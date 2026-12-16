@@ -1,0 +1,36 @@
+{
+  "name": "LoyaltyBI",
+  "dataColors": [
+    "#0D9488",
+    "#103B40",
+    "#64748B",
+    "#38BDF8",
+    "#D97706",
+    "#94A3B8",
+    "#DC2626",
+    "#14B8A6"
+  ],
+  "background": "#F4F6F8",
+  "foreground": "#1E293B",
+  "tableAccent": "#0D9488",
+  "good": "#15803D",
+  "neutral": "#D97706",
+  "bad": "#DC2626",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI",
+      "fontSize": 28,
+      "color": "#103B40"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#103B40"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#64748B"
+    }
+  }
+}
