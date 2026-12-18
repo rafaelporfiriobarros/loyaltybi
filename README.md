@@ -7,6 +7,14 @@
 
 Projeto de Business Intelligence voltado à análise de campanhas de fidelização no varejo supermercadista, desenvolvido com Power BI, Power Query, DAX e modelagem dimensional.
 
+## Dashboard interativo
+
+Acesse o relatório interativo do LoyaltyBI e explore
+os indicadores comerciais, operacionais e financeiros
+da campanha de fidelização.
+
+[Visualizar dashboard no Power BI](https://app.powerbi.com/view?r=eyJrIjoiNmY4YTM4ZjYtZGFkNi00NmEyLThhOGUtMmYwN2UxNmRlMGE0IiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9)
+
 ## Sobre o projeto
 
 O LoyaltyBI simula um cenário de negócio em que uma rede de supermercados utiliza campanhas de distribuição de selos e resgate de recompensas para estimular o consumo, aumentar a recorrência de compras e fortalecer o relacionamento com seus clientes.
